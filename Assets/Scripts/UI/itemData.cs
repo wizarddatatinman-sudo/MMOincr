@@ -6,4 +6,5 @@ public class itemData : ScriptableObject
     public string itemName;
     public int basePrice;
     public Sprite icon;
+    public bool isGatherable = true;
 }

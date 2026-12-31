@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34f560e9bc4b495db13c030922ad93b9, type: 3}
+  m_Name: Touiller l'Emmental
+  m_EditorClassIdentifier: 
+  recipeName: Touiller l'Emmental
+  ingredients:
+  - item: {fileID: 11400000, guid: 4c7a0a0eaebbbba4d931f44acb1b0ab4, type: 2}
+    quantity: 2
+  - item: {fileID: 11400000, guid: 87eb773bc92295648badc1346d1badb3, type: 2}
+    quantity: 1
+  resultItem: {fileID: 11400000, guid: 65f95edc0d0546f5a78f491effca85b8, type: 2}
+  resultQuantity: 1
+  craftDuration: 5000
+  requiredLevel: 5
+  craftIcon: {fileID: 0}

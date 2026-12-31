@@ -1,0 +1,8 @@
+{
+  "name": "MMOincr.Economy.Tests",
+  "rootNamespace": "MMOincr.Economy.Tests",
+  "references": ["MMOincr.Economy"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}
